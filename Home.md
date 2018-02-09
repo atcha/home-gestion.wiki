@@ -15,3 +15,11 @@ _for server_
 * npm install
 * npm start
 
+_for db_
+* install mysql 
+* run db script
+
+### Usage
+Now you have run server and app
+you can navigate into app
+Go to other wiki pages to know how to use app
